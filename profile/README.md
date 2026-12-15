@@ -28,8 +28,10 @@ curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manife
 - [Recovery](https://github.com/AOSPA-ON-CMF-PHONE-1/bootable_recovery)
 - [WPA supplicant](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8)
 
-The kernel and modules are built inline with Kleaf; see the device tree README
-for kernel manifest details. The build is not yet hardware-tested. Proprietary
+The ROM uses the prebuilt kernel and matching modules from
+[android_device_nothing_Tetris-kernel](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel).
+The manifest also syncs the Linux 6.1 kernel source and MT6878 device-module
+trees for kernel rebuilds. The build is not yet hardware-tested. Proprietary
 vendor files must be redistributed only where legally permitted.
 
 ## License & credits
