@@ -7,7 +7,7 @@ Community open-source AOSPA (Paranoid Android) port for the CMF Phone 1
 
 ```bash
 mkdir aospa-tetris && cd aospa-tetris
-curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manifest/HEAD/setup-tetris.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manifest/calcite/setup-tetris.sh | bash
 ./rom-build.sh Tetris --gms -j$(nproc)
 ```
 
