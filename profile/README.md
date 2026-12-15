@@ -34,7 +34,11 @@ vendor files must be redistributed only where legally permitted.
 
 ## License & credits
 
-This project is open source and is based on the work of
-[AOSPA / Paranoid Android](https://github.com/AOSPA) and
+This open-source project is maintained by **Anshuman Ahirwar**
+([@anshumanahirwar](https://github.com/anshumanahirwar)) and is based on the
+work of [AOSPA / Paranoid Android](https://github.com/AOSPA) and
 [LineageOS](https://github.com/LineageOS), along with AOSP and community
-contributors. See [LICENSE.md](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/blob/main/LICENSE.md) for details.
+contributors. Thanks to **Lucy** and **Sreelekshman** for the base device tree,
+and to **Roronoa ZORO** for help with the port. See
+[LICENSE.md](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/blob/main/LICENSE.md)
+for details.

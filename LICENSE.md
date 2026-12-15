@@ -4,6 +4,16 @@
 this organization is provided under the licenses of its respective upstream
 projects.
 
+## Maintainer & port license
+
+The AOSPA on CMF Phone 1 port is maintained by **Anshuman Ahirwar**
+([@anshumanahirwar](https://github.com/anshumanahirwar), "Anshuman X").
+Original port and bring-up work in this organization is released as open source
+under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**,
+unless an individual repository states otherwise.
+
+Copyright (C) 2026 Anshuman Ahirwar.
+
 ## Credits
 
 This bring-up would not be possible without the work of:
@@ -14,6 +24,9 @@ This bring-up would not be possible without the work of:
   MediaTek sepolicy work.
 - **Android Open Source Project (AOSP)** — the base Android platform.
 - **CMF by Nothing** — CMF Phone 1 (`Tetris`) device and kernel sources.
+- **Lucy** — base device tree (DT).
+- **Sreelekshman** — base device tree (DT).
+- **Roronoa ZORO** — help with porting.
 - **All community contributors** who tested, reported issues, and submitted
   changes.
 
