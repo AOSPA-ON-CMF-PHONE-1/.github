@@ -1,12 +1,13 @@
 # AOSPA on CMF Phone 1
 
-Community PenguinOS/AOSPA port for the CMF Phone 1 (`Tetris`, MT6878).
+Community open-source AOSPA (Paranoid Android) port for the CMF Phone 1
+(`Tetris`, MT6878), built on top of LineageOS and AOSP work.
 
 ## Build
 
 ```bash
 mkdir aospa-tetris && cd aospa-tetris
-curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manifest/celerity/setup-tetris.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manifest/HEAD/setup-tetris.sh | bash
 ./rom-build.sh Tetris --gms -j$(nproc)
 ```
 
@@ -15,8 +16,25 @@ curl -fsSL https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/android_manife
 - [Build manifest](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest)
 - [Device tree](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris)
 - [Prebuilt kernel](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel)
+- [Kernel device modules](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878)
 - [Vendor files](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris)
+- [MediaTek hardware](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek)
 - [MediaTek policy](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr)
+- [AOSPA vendor](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa)
+- [Lineage compatibility](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_lineage_compat)
+- [Dolby](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby)
+- [Build system (Soong)](https://github.com/AOSPA-ON-CMF-PHONE-1/build_soong)
+- [Tinycompress](https://github.com/AOSPA-ON-CMF-PHONE-1/android_external_tinycompress)
+- [Recovery](https://github.com/AOSPA-ON-CMF-PHONE-1/bootable_recovery)
+- [WPA supplicant](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8)
 
-The build uses a prebuilt kernel and is not yet hardware-tested. Proprietary
+The kernel and modules are built inline with Kleaf; see the device tree README
+for kernel manifest details. The build is not yet hardware-tested. Proprietary
 vendor files must be redistributed only where legally permitted.
+
+## License & credits
+
+This project is open source and is based on the work of
+[AOSPA / Paranoid Android](https://github.com/AOSPA) and
+[LineageOS](https://github.com/LineageOS), along with AOSP and community
+contributors. See [LICENSE.md](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/blob/main/LICENSE.md) for details.
