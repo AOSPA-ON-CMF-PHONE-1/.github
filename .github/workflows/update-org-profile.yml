@@ -1,0 +1,23 @@
+#
+# Copyright (C) 2026 Paranoid Android
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+name: Update Organization Home Page
+
+on:
+  schedule:
+    # Runs 5 minutes after the changelogs bot every 6 hours UTC
+    - cron: "5 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-latest-changes:
+    uses: AOSPA-ON-CMF-PHONE-1/changelogs/.github/workflows/sync-org-profile.yml@main
+    with:
+      org: AOSPA-ON-CMF-PHONE-1
+      profile_path: profile/README.md

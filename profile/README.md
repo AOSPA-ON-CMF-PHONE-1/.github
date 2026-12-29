@@ -12,6 +12,11 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 - **Left-side volume panel** default matching CMF Phone 1's physical button placement
 - **Automated changelogs** tracked across every organization repository at [AOSPA-ON-CMF-PHONE-1/changelogs](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs)
 
+## Latest Changes
+
+<!-- CHANGELOG_BOT:START -->
+<!-- CHANGELOG_BOT:END -->
+
 ## Build
 
 ```bash
