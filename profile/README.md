@@ -9,7 +9,7 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 
 ## Highlights
 
-- **Android 17 / Penguin OS 17.1.1** base with SELinux Enforcing and MindTheGapps (`--gms`) support
+- **Android 17 / Penguin OS 17.1.1** base with SELinux Enforcing and PixelOS GMS (`--gms`, `vendor/pixel/gms`) support
 - **AOSPA Recovery** built into `vendor_boot` with FocalTech touchscreen modules, MediaTek boot control (`ufs-bsg`), health HAL, and `fastbootd`
 - **Pure-Rust MediaTek Power HAL + Laminar ADPF** with native `/proc/gpufreqv2` GPU floor voting and MT6878 cluster/DVFSRC/GED tuning
 - **Dolby Atmos** with integrated system Volume control tab in the bottom navigation pill
