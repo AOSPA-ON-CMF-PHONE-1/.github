@@ -21,6 +21,8 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 <!-- CHANGELOG_BOT:START -->
 | Date | Repository | Commit | Change |
 | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) | [`51e266f`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/51e266fabedd5133fbacc721b4a866b840c830a0) | Tetris: Expose camera ANC and ISPHAL libs in public.libraries.txt |
+| 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`d4577f2`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4577f288f5d6495915976c80fa3e2460415e29b) | Tetris: Switch system, product, and system_ext to EROFS |
 | 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`d598781`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d59878146746b1c3aed618400662fceede458e18) | Tetris: sensors: Add legacy 1.0 sensors multihal wrapper |
 | 2026-12-29 | [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) | [`5fb997f`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/5fb997f6d5c127a323a0e4bece0f3b331af42a92) | Tetris: Add Nothing Camera |
 | 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`d3f46fd`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/d3f46fdd0d49d89a41d97339714fc39c11e49671) | manifest: Add vendor/nothing/camera |
@@ -29,8 +31,6 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 | 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`e0e0734`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/e0e0734c1f2df1a29f8c3c590a414cdfa4b2400f) | Tetris: Integrate standalone Nothing Camera and unset video EIS |
 | 2026-12-29 | [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) | [`3d53f4c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a) | camera: Import Nothing Camera (v1.23) |
 | 2026-12-29 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | [`6ec3d41`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/6ec3d415dda78e367303714c795eb3550fca274f) | ota: Remove __pycache__ and add .gitignore |
-| 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`0040463`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/004046375b1eb0a6262d49ee34a4064cee0031ed) | manifest: Default vendor/aospa to aospa-calcite and add OTA docs |
-| 2026-12-29 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | [`b1d60da`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/b1d60dae061f7231c8dc3c426002783d9c69988a) | ota: Add ParanoidHub feed support |
 
 *Auto-updated by [`AOSPA-ON-CMF-PHONE-1/changelogs`](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs) bot · [Full Changelog](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/CHANGELOG.md) · [Latest Batch](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/changelogs/latest.md)*
 <!-- CHANGELOG_BOT:END -->
