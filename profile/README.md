@@ -21,6 +21,8 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 <!-- CHANGELOG_BOT:START -->
 | Date | Repository | Commit | Change |
 | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`6fd06e7`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/6fd06e78692a9784667714b30ce04426dfe743c5) | Tetris: sensors: Add self-contained sensors.mtk.subhal 1.0->2.0 multihal bridge |
+| 2026-12-29 | [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) | [`93f15c6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/93f15c63ef69d18b9d23cf12e1cdfcca6574ea97) | Tetris : add Nothing Camera |
 | 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`bcfa05c`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/bcfa05c83b151ce8ffa0ca4cf56de5e4a3b6b4d7) | manifest: Add standalone vendor/nothing/camera (Nothing Camera) |
 | 2026-12-29 | [`android_device_mediatek_sepolicy_vndr`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr) | [`a26802b`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/a26802b7eee2c2ef405b5f948221c9bbb4089008) | sepolicy_vndr: Label IISPModule/internal/1 as mtk_hal_isphal_service for Enforcing priv_app access |
 | 2026-12-29 | [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) | [`7ef02a2`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/7ef02a23bf600ad437f718e088b47f05f8b027e0) | Tetris: Update libntcamselector.so with AI moon vendor tag support |
@@ -29,8 +31,6 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 | 2026-12-29 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | [`55ff04a`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/55ff04adbcb56e894a4e2aed96abafb7f720c776) | ota: Remove compiled __pycache__ artifacts and add .gitignore |
 | 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`ce33cc3`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/ce33cc33916ceb8cc54ebaf0d87a3eef980de2cc) | manifest: Default Tetris.xml to clean upstream AOSPA vendor (aospa-calcite) and add OTA docs |
 | 2026-12-29 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | [`6782776`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/6782776e6b18e32489a0c615bdccb5838e681e16) | ota: Add ParanoidHub feed (aospa/Tetris.json) and dual-ROM publish_ota.sh support |
-| 2026-12-29 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | [`1fd90da`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/1fd90da57cd067464b9df2cf2f72aff4ac8f50b9) | ota: Initialize Tetris OTA feed, whatsnew metadata, and publish_ota tooling |
-| 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`75dea0e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/75dea0e39eb37ae1f128f3947901e695eb377bfd) | manifest: Scope local manifest explicitly to CLO / AOSPA-based ROMs |
 
 *Auto-updated by [`AOSPA-ON-CMF-PHONE-1/changelogs`](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs) bot · [Full Changelog](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/CHANGELOG.md) · [Latest Batch](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/changelogs/latest.md)*
 <!-- CHANGELOG_BOT:END -->
