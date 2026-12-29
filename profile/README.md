@@ -21,6 +21,8 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 <!-- CHANGELOG_BOT:START -->
 | Date | Repository | Commit | Change |
 | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | [`2935302`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/29353023415d160ce8710b97e5dc50e21a8f5b91) | profile: Update GMS reference from MindTheGapps to PixelOS GMS |
+| 2026-12-29 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | [`731293d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/731293dc0d1ad9efc0099bb541098fb21745b2fd) | manifest: Switch GMS from MindTheGapps to PixelOS proprietary_vendor_pixel_gms-17 |
 | 2026-12-29 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | [`71980bc`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/71980bc9d43bbc653afb182ddada3f0997bc0960) | ci: Auto-trigger org home page sync every 30m and on profile updates |
 | 2026-12-29 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | [`682cbca`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/682cbcabf6486f062ba8366b3e84a53fa3c0b171) | assets: Add AOSPA x CMF Phone 1 organization avatar and home page banner |
 | 2026-12-29 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | [`a9b924e`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/a9b924ef99c92c7b8f55f68d202a3899f1622339) | profile: Wire organization home page Latest Changes to changelogs bot |
@@ -29,8 +31,6 @@ port for the Nothing CMF Phone 1 (`Tetris`, MediaTek Dimensity 7300 / MT6878).
 | 2026-12-29 | [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) | [`c364d0a`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/c364d0a0e48bfbd28c7037c0c4c7a53c5ec44354) | dolby: Replace LineageOS copyright headers with Paranoid Android 2026 |
 | 2026-12-29 | [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) | [`e2f676a`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/e2f676a69f10726663627afed7a5588344eaec27) | DolbyAtmos: Add Volume control tab to bottom pill with all-system-volumes page |
 | 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`7cda265`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/7cda265294ec08104c01e600d0d1dbe30e1ea4f6) | Tetris: Replace LineageOS copyright headers with Paranoid Android 2026 and add README Copyright |
-| 2026-12-29 | [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | [`0417b3e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/0417b3ea3666da2a906c934945f122a1133807cb) | Tetris: Eliminate QS blur lag via EXPENSIVE_RENDERING CPU floor, Kawase blur, and Laminar tuning |
-| 2026-12-29 | [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) | [`f442bc0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/f442bc02d116f76dc4ab7c76896c7138abfa9992) | mediatek: Replace LineageOS copyright headers with Paranoid Android 2026 |
 
 *Auto-updated by [`AOSPA-ON-CMF-PHONE-1/changelogs`](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs) bot · [Full Changelog](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/CHANGELOG.md) · [Latest Batch](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/blob/main/changelogs/latest.md)*
 <!-- CHANGELOG_BOT:END -->
