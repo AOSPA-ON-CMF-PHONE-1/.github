@@ -8,8 +8,8 @@ name: Update Organization Home Page
 
 on:
   schedule:
-    # Runs automatically 5 minutes after the changelogs bot every 30 minutes
-    - cron: "5,35 * * * *"
+    # Runs off-peak 5 minutes after the changelogs bot (:22 and :52 UTC)
+    - cron: "22,52 * * * *"
   push:
     branches: [main]
     paths:
@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   sync-latest-changes:
-    if: github.actor != 'github-actions[bot]'
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     uses: AOSPA-ON-CMF-PHONE-1/changelogs/.github/workflows/sync-org-profile.yml@main
     with:
       org: AOSPA-ON-CMF-PHONE-1
