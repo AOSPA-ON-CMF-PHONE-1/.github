@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AOSPA-ON-CMF-PHONE-1/.github/main/assets/banner.png" alt="AOSPA on CMF Phone 1 (Tetris)" width="100%" />
+</p>
+
 # AOSPA on CMF Phone 1
 
 Community open-source AOSPA / Penguin OS (Android 17, `calcite` / `celerity`)
